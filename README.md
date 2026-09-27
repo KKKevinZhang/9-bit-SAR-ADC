@@ -36,6 +36,9 @@ The design was completed as part of a multi-group tape-out project (ECE 266). It
 | Resolution | 9-bit differential |
 | Technology | TSMC 65nm |
 | Supply Voltage | 1 V |
+| Sampling Rate | 10 MS/s |
+| CDAC Unit Capacitance | 5 fF |
+| Common-Mode Voltage (VCM) | 0.5 V |
 | SNDR (post-dummy fill, extracted) | **49.93 dB** |
 | Comparator Offset (MC Mean) | **-2.33 mV** |
 | Comparator Propagation Delay | **200 ps (TT) / 158 ps (FF) / 273 ps (SS)** |
