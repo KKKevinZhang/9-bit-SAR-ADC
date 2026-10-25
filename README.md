@@ -176,7 +176,7 @@ Consistent layout practices were applied across all blocks:
 
 Full **R-C-CC** extraction was performed using Calibre xRC prior to post-layout simulations.
 
-*   **SNDR / SNR Verification:** Conducted transient noise simulations on the fully assembled ADC. Even after the performance degradation typically caused by adding dummy metal fillers, the ADC robustly maintained an **SNDR of 49.93 dB** and **SNR of 49.71 dB**.
+*   **SNDR / SNR Verification:** Conducted transient noise simulations on the fully assembled ADC. Even after the performance degradation typically caused by adding dummy metal fillers, the ADC robustly maintained an **SNDR of 49.93 dB**.
 *   **DRC / LVS:** Passed full-chip Calibre checks, resolving all antenna rules via metal jumpers/bridges.
 
 <p align="center">
