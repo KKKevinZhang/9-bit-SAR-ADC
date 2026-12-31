@@ -1,0 +1,60 @@
+Die_pin,Name,Function,Nominal_V_or_domain
+1,VDDIO,Digital supply (DVDD),1.0
+2,AVDD1,Analog supply,1.0
+3,AVSS1,Analog ground,0
+4,AVDDESD1,Analog ESD supply,1.0
+5,VCM1,Common-mode input,0.5
+6,INN1,Analog input (−),0~1
+7,INP1,Analog input (+),0~1
+8,AVSS2,Analog ground,0
+9,VCM2,Common-mode input,0.5
+10,INP2,Analog input (+),0~1
+11,INN2,Analog input (−),0~1
+12,AVDDESD2,Analog ESD supply,1.0
+13,AVDD2,Analog supply,1.0
+14,VCM3,Common-mode input,0.5
+15,INP3,Analog input (+),0~1
+16,INN3,Analog input (−),0~1
+17,AVDDESD3,Analog ESD supply,1.0
+18,AVDD3,Analog supply,1.0
+19,AVSS3/VSS4,Shared analog GND,0
+20,VCM4,Common-mode input,0.5
+21,INP4,Analog input (+),0~1
+22,INN4,Analog input (−),0~1
+23,AVDDESD4,Analog ESD supply,1.0
+24,AVDD4,Analog supply,1.0
+25,VCM5,Common-mode input,0.5
+26,INP5,Analog input (+),0~1
+27,INN5,Analog input (−),0~1
+28,AVDDESD5,Analog ESD supply,1.0
+29,AVSS5,Analog ground,0
+30,AVDD5,Analog supply,1.0
+31,VCM6,Common-mode input,0.5
+32,INP6,Analog input (+),0~1
+33,INN6,Analog input (−),0~1
+34,AVDDESD6,Analog ESD supply,1.0
+35,AVDD6,Analog supply,1.0
+36,AVSS6,Analog ground,0
+37,INP7,Analog input (+),0~1
+38,INN7,Analog input (−),0~1
+39,VCM7,Common-mode input,0.5
+40,AVDDESD7,Analog ESD supply,1.0
+41,AVSS7,Analog ground,0
+42,AVDD7,Analog supply,1.0
+43,VSS,Digital ground,0
+44,VSSESD,Digital ESD ground,0
+45,MUX0,Select input,Logic
+46,MUX1,Select input,Logic
+47,MUX2,Select input,Logic
+48,EOC,Conversion flag,Logic
+49,D<8>,Output bit 8 (MSB),Logic
+50,D<7>,Output bit 7,Logic
+51,D<6>,Output bit 6,Logic
+52,D<5>,Output bit 5,Logic
+53,D<4>,Output bit 4,Logic
+54,D<3>,Output bit 3,Logic
+55,D<2>,Output bit 2,Logic
+56,D<1>,Output bit 1,Logic
+57,D<0>,Output bit 0 (LSB),Logic
+58,CLKIN,Clock input,Logic
+59,DVDDESD,Digital ESD supply,2.5
