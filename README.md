@@ -25,7 +25,7 @@ We designed a **9-bit differential SAR ADC** in TSMC 65 nm, integrated it with s
 | **Extraction and simulation** | CDAC weight mismatch | Below 0.2% in magnitude after extraction |
 | | Comparator input offset | **−2.33 mV** Monte Carlo mean at TT |
 | | Comparator delay | **200 ps** at TT · 158 ps at FF · 273.5 ps at SS |
-| | Post-fill spectrum | **49.93 dB** (Cadence plot labeled `spectrum_snr`) |
+| | Post-fill spectrum | **49.93 dB** |
 | | Average core power | **260.7 µW** simulated |
 | **Measured silicon** | Dynamic test conditions | **2 MS/s** · 400,018 conversions per tone · approximately −0.1 dBFS |
 | | 2 kHz input | **42.39 dB SNDR · 6.75 bits ENOB** · 50.55 dB SNR · 45.49 dBc SFDR |
